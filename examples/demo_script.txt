@@ -1,0 +1,7 @@
+# Multi-sentence + [BROLL] hybrid talking-head script example
+# Regular lines render on-camera talking head (alternating 1.0x and 1.11x framing).
+# Lines prefixed with [BROLL: path] switch to full-screen visual slide + cloned voiceover (0 lip-sync GPU cost).
+
+以前拍一条口播视频，光是架相机打光就得折腾半天。现在连网页都不用开，写好纯文字就能全自动出片。
+[BROLL: docs/architecture.png] 讲核心观点的时候数字人露脸，讲架构图和数据的时候自动切全屏配图，直接省掉七成显卡渲染时间。
+跑完当场强制关闭云端显卡，再也不用担心忘关网页把一个月额度扣光。

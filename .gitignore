@@ -1,0 +1,19 @@
+# Prevent accidental commit of private face videos, voice recordings, and generated outputs
+assets/*
+!assets/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Python & Environment
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+.env
+.env.*
+*.pkl
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
